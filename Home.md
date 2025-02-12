@@ -17,8 +17,7 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 ***
 
 ## Technologies
-<table> <tr> <td align="center"> <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Expo_logo.png" width="100"> <br><b>Expo (React Native)</b> </td> <td align="center"> <img src="https://fastapi.tiangolo.com/img/logo-margin/logo-teal.png" width="100"> <br><b>FastAPI</b> </td> <td align="center"> <img src="https://www.mongodb.com/assets/images/global/leaf.svg" width="100"> <br><b>MongoDB</b> </td> </tr> <tr> <td align="center"> <img src="https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png" width="100"> <br><b>AWS</b> </td> <td align="center"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg" width="100"> <br><b>PyTorch</b> </td> <td align="center"> <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="100"> <br><b>Hugging Face</b> </td> </tr> </table>
-***
+<table> <tr> <td align="center"> <img src="https://miro.medium.com/v2/resize:fit:512/1*3o8TOSojT64ChGpjop0USA.png" width="150"> <br><b>Expo (React Native)</b> </td> <td align="center"> <img src="https://fastapi.tiangolo.com/img/logo-margin/logo-teal.png" width="150"> <br><b>FastAPI</b> </td> <td align="center"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCz3PAEJZKEsqwwkY935c7AhS1dHKBx2HLOg&s" width="150"> <br><b>MongoDB</b> </td> </tr> <tr> <td align="center"> <img src="https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png" width="150"> <br><b>AWS</b> </td> <td align="center"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg" width="150"> <br><b>PyTorch</b> </td> <td align="center"> <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="150"> <br><b>Hugging Face</b> </td> </tr> </table>
 
 ## CS691 - Spring 2025 Deliverables
 
