@@ -31,7 +31,7 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 ### Retrospectives
 
 #### Sprint 0 Retrospectives
-[Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=FZbB3m5cA0Y) | [Download Deliverable 0 Retrospective Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint0/Rectrospective-sprint0/Retrospective.mp4)
+[Watch Sprint 0 Retrospective Video](https://youtu.be/LjQaQstODJ0) | [Download Deliverable 0 Retrospective Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint0/Rectrospective-sprint0/Retrospective.mp4)
 
 ### Team Working Agreement
 
