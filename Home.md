@@ -6,7 +6,7 @@
 
 CalorieMate is a smart, AI-powered application designed for health-conscious users who want to effortlessly track their food intake and manage their diet. Unlike traditional calorie-tracking apps that require manual data entry, CalorieMate leverages AI to automatically identify food from photos, calculate nutrition, and offer personalized meal suggestions. This innovative approach saves time, improves accuracy, and supports users in achieving their health goals, whether it be weight loss, muscle gain, or overall wellness. With features like barcode scanning for packaged food and a user-friendly interface, CalorieMate ensures a seamless and engaging tracking experience that promotes long-term healthy habits.
 
-[Project Description as PDF]() | <a id="raw-url" href="">Download Project Description  as Word Document</a>
+[Project Description as PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/Project%20Description.docx">Download Project Description  as Word Document</a>
 
 ***
 
@@ -53,6 +53,9 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 #### Sprint 1 Planning
 [Watch Sprint 1 Planning Video](https://youtu.be/acYOun7YJlo) | [Download Sprint 1 Planning Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%201/planning.mp4)
 
+### Sprint Burndown Charts
+[Sprint 1 Burndown Chart](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Photos/burndown%20chart%20sp1.png)
+
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/Team%20Working%20Agreement%20-%20Team%20The%20Innovators.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/Team%20Working%20Agreement%20-%20Team%20The%20Innovators.docx)
@@ -64,8 +67,8 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 
 ### Architecture Diagram
 
-- [Conceptual Architecture Diagram]()
-- [Sequence Diagram]()
+- [Conceptual Architecture Diagram](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Photos/architecture.png)
+- [Sequence Diagram](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Photos/sequence.png)
 
 ### Product Personas
 [Persona 1](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Personas/emma.png)
@@ -78,7 +81,7 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 
 ### User Stories
 
-[View User Stories & Acceptance Criteria Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories & Acceptance Criteria as Excel Workbook</a>
+[View User Stories & Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/User%20Stories%20.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/User%20Stories%20.xlsx">Download User Stories & Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases Sprint 1 PDF]() | <a id="raw-url" href="">Download Test Cases Sprint 1 as Excel Workbook</a>
+[View Test Cases Sprint 1 PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/test%20cases%20sprint%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/test%20cases%20sprint%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
