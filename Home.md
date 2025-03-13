@@ -28,10 +28,28 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
    
    1b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint0/Presentation-Sprint0/CalorieMate_Sprint0.pptx)
 
+2. [Watch Deliverable 1 Presentation Video](https://youtu.be/XdIdgP-_Rts) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/sprint%201.mp4">Download Deliverable 1 Presentation Video</a>
+
+   2a. [View Deliverable 1 Presentation Slides as PDF]()
+
+   2b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+
+   2c. [Watch Demo 1](https://www.youtube.com/watch?v=BZhLueVsEVQ&feature=youtu.be) | <a id="raw-url" href="https://youtube.com/shorts/NkgmBvTwhDc">Download Demo 1 Video</a>
+
+   2d. [Frontend Sprint 1](https://github.com/htmw/2025S-The-Innovators/tree/main/Code) 
+
 ### Retrospectives
 
 #### Sprint 0 Retrospectives
 [Watch Sprint 0 Retrospective Video](https://youtu.be/LjQaQstODJ0) | [Download Deliverable 0 Retrospective Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint0/Rectrospective-sprint0/Retrospective.mp4)
+
+#### Sprint 1 Retrospectives
+[Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=Ldicm3GydnI) | [Download Deliverable 1 Retrospective Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%201/retrospective%201.mp4)
+
+### Retrospectives
+
+#### Sprint 1 Planning
+[Watch Sprint 1 Planning Video](https://youtu.be/acYOun7YJlo) | [Download Sprint 1 Planning Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%201/planning.mp4)
 
 ### Team Working Agreement
 
@@ -39,7 +57,13 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 
 ***
 
+
 ## Additional Project Artifacts
+
+### Architecture Diagram
+
+- [Conceptual Architecture Diagram]()
+- [Sequence Diagram]()
 
 ### Product Personas
 [Persona 1](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Personas/emma.png)
@@ -49,3 +73,10 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 [Persona 3](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Personas/kruti.png)
 
 ***
+
+### User Stories
+
+[View User Stories & Acceptance Criteria Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories & Acceptance Criteria as Excel Workbook</a>
+
+### Application Test Cases
+[View Test Cases Sprint 1 PDF]() | <a id="raw-url" href="">Download Test Cases Sprint 1 as Excel Workbook</a>
