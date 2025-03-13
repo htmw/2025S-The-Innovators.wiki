@@ -6,6 +6,8 @@
 
 CalorieMate is a smart, AI-powered application designed for health-conscious users who want to effortlessly track their food intake and manage their diet. Unlike traditional calorie-tracking apps that require manual data entry, CalorieMate leverages AI to automatically identify food from photos, calculate nutrition, and offer personalized meal suggestions. This innovative approach saves time, improves accuracy, and supports users in achieving their health goals, whether it be weight loss, muscle gain, or overall wellness. With features like barcode scanning for packaged food and a user-friendly interface, CalorieMate ensures a seamless and engaging tracking experience that promotes long-term healthy habits.
 
+[Project Description as PDF]() | <a id="raw-url" href="">Download Project Description  as Word Document</a>
+
 ***
 
 ## Team Name: The Innovators
@@ -28,11 +30,11 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
    
    1b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint0/Presentation-Sprint0/CalorieMate_Sprint0.pptx)
 
-2. [Watch Deliverable 1 Presentation Video](https://youtu.be/XdIdgP-_Rts) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/sprint%201.mp4">Download Deliverable 1 Presentation Video</a>
+2. [Watch Deliverable 1 Presentation Video](https://youtu.be/XdIdgP-_Rts) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%201/video%201.mp4">Download Deliverable 1 Presentation Video</a>
 
-   2a. [View Deliverable 1 Presentation Slides as PDF]()
+   2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%201/CalorieMate_Sprint1%5B1%5D.pdf)
 
-   2b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+   2b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%201/CalorieMate_Sprint1%5B1%5D.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
    2c. [Watch Demo 1](https://www.youtube.com/watch?v=BZhLueVsEVQ&feature=youtu.be) | <a id="raw-url" href="https://youtube.com/shorts/NkgmBvTwhDc">Download Demo 1 Video</a>
 
