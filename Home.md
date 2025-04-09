@@ -47,7 +47,7 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 
    3b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%201/CalorieMate_Sprint1%5B1%5D.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
-   3c. [Watch Demo 2](https://youtube.com/shorts/NkgmBvTwhDc) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%201/videoplayback.mp4">Download Demo 1 Video</a>
+   3c. [Watch Demo 2](https://youtube.com/shorts/NkgmBvTwhDc) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%201/videoplayback.mp4">Download Demo 2 Video</a>
 
    3d. [Codebase Sprint 2](https://github.com/htmw/2025S-The-Innovators/tree/main/Code) 
 
