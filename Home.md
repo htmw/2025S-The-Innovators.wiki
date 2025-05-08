@@ -27,7 +27,7 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 ### User Manual
 [View User Manual]() | [Download User Manual]()
 ### Deployment Manual
-[View Deployment Manual]() | [Download Deployment Manual]()
+[View Deployment Manual](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/CalorieMate%20Deployment%20Manual.pdf) | [Download Deployment Manual](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/CalorieMate%20Deployment%20Manual.docx)
 ### Technical Paper
 [View Technical Paper]() | [Download Technical Paper]()
 
@@ -64,9 +64,9 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 
 4. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=mDmYZZHEsg8) | <a id="raw-url" href="">Download Deliverable 3 Presentation Video</a>
 
-   3a. [View Deliverable 3 Presentation Slides as PDF]()
+   3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%203/CalorieMate_Sprint3.pdf)
 
-   3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+   3b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%203/CalorieMate_Sprint3.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 
    3c. [Watch Demo 3](https://www.youtube.com/watch?v=mZnkS07wtVQ) | <a id="raw-url" href="">Download Demo 2 Video</a>
 
@@ -105,7 +105,7 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 <br />
 [Sprint 2 Burndown Chart](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Photos/burndown%20chart%20sp2.png)
 <br />
-[Sprint 3 Burndown Chart]()
+[Sprint 3 Burndown Chart](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Photos/burndown%20chart%20sp3.png)
 
 
 ### Team Working Agreement
@@ -140,4 +140,4 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 
 [View Test Cases Sprint 2 PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/TestCase%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/TestCase%202.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
 
-[View Test Cases Sprint 3 PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/TestCase%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/TestCase%202.xlsx">Download Test Cases Sprint 3 as Excel Workbook</a>
+[View Test Cases Sprint 3 PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/Test%20Case%203.pdf) | <a id="raw-url" href="hhttps://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/Test%20Case%203%20(1).xlsx">Download Test Cases Sprint 3 as Excel Workbook</a>
