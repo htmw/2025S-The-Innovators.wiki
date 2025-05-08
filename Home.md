@@ -25,11 +25,11 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 [Watch MVP Demo Video](https://www.youtube.com/watch?v=mZnkS07wtVQ) | [Download MVP Demo Video]()
 ## Application Manual
 ### User Manual
-[View User Manual]() | [Download User Manual]()
+[View User Manual](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/CalorieMate%20User%20Manual.pdf) | [Download User Manual](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/CalorieMate%20User%20Manual.docx)
 ### Deployment Manual
 [View Deployment Manual](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/CalorieMate%20Deployment%20Manual.pdf) | [Download Deployment Manual](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/CalorieMate%20Deployment%20Manual.docx)
 ### Technical Paper
-[View Technical Paper]() | [Download Technical Paper]()
+[View Technical Paper](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Technical%20Paper.pdf) | [Download Technical Paper](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Technical%20Paper.docx)
 
 
 ## CS691 - Spring 2025 Deliverables
