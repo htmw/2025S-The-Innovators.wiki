@@ -28,7 +28,7 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 [View User Manual]() | [Download User Manual]()
 ### Deployment Manual
 [View Deployment Manual]() | [Download Deployment Manual]()
-##3 Technical Paper
+### Technical Paper
 [View Technical Paper]() | [Download Technical Paper]()
 
 
