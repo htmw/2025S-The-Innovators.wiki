@@ -23,7 +23,7 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 
 ## Final MVP Demo
 [Watch MVP Demo Video](https://www.youtube.com/watch?v=mZnkS07wtVQ) | [Download MVP Demo Video]()
-##Application Manual
+## Application Manual
 ### User Manual
 [View User Manual]() | [Download User Manual]()
 ### Deployment Manual
