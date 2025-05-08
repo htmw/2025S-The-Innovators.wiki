@@ -140,4 +140,4 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 
 [View Test Cases Sprint 2 PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/TestCase%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/TestCase%202.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
 
-[View Test Cases Sprint 3 PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/Test%20Case%203.pdf) | <a id="raw-url" href="hhttps://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/Test%20Case%203%20(1).xlsx">Download Test Cases Sprint 3 as Excel Workbook</a>
+[View Test Cases Sprint 3 PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/Test%20Case%203.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/Test%20Case%203%20(1).xlsx">Download Test Cases Sprint 3 as Excel Workbook</a>
