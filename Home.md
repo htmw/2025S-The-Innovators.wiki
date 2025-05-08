@@ -51,6 +51,16 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 
    3d. [Codebase Sprint 2](https://github.com/htmw/2025S-The-Innovators/tree/main/Code) 
 
+4. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=mDmYZZHEsg8) | <a id="raw-url" href="">Download Deliverable 3 Presentation Video</a>
+
+   3a. [View Deliverable 3 Presentation Slides as PDF]()
+
+   3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+
+   3c. [Watch Demo 3](https://www.youtube.com/watch?v=mZnkS07wtVQ) | <a id="raw-url" href="">Download Demo 2 Video</a>
+
+   3d. [Codebase Sprint 3](https://github.com/htmw/2025S-The-Innovators/tree/main/Code) 
+
 
 ### Retrospectives
 
@@ -63,6 +73,9 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 #### Sprint 2 Retrospectives
 [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=uiQOT7EyyG4) | [Download Deliverable 2 Retrospective Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%202/Sprint-2_Retrospective.mp4)
 
+#### Sprint 3 Retrospectives
+[Watch Sprint 3 Retrospective Video](https://www.youtube.com/watch?v=6-60uqW2BAA) | [Download Deliverable 3 Retrospective Video]()
+
 
 ### Retrospectives
 
@@ -72,10 +85,16 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 #### Sprint 2 Planning
 [Watch Sprint 2 Planning Video](https://youtu.be/O3cs8ktydx0) | [Download Sprint 2 Planning Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%202/Sprint_2_planning.mp4)
 
+#### Sprint 3 Planning
+[Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=bFEaWUDE7Fc) | [Download Sprint 3 Planning Video]()
+
+
 ### Sprint Burndown Charts
 [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Photos/burndown%20chart%20sp1.png)
 <br />
 [Sprint 2 Burndown Chart](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Photos/burndown%20chart%20sp2.png)
+<br />
+[Sprint 3 Burndown Chart]()
 
 
 ### Team Working Agreement
@@ -109,3 +128,5 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 [View Test Cases Sprint 1 PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/test%20cases%20sprint%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/test%20cases%20sprint%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
 
 [View Test Cases Sprint 2 PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/TestCase%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/TestCase%202.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
+
+[View Test Cases Sprint 3 PDF](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/TestCase%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/General%20Documents/TestCase%202.xlsx">Download Test Cases Sprint 3 as Excel Workbook</a>
