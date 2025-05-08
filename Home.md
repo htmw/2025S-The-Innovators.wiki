@@ -85,7 +85,7 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=uiQOT7EyyG4) | [Download Deliverable 2 Retrospective Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%202/Sprint-2_Retrospective.mp4)
 
 #### Sprint 3 Retrospectives
-[Watch Sprint 3 Retrospective Video](https://www.youtube.com/watch?v=6-60uqW2BAA) | [Download Deliverable 3 Retrospective Video]()
+[Watch Sprint 3 Retrospective Video](https://www.youtube.com/watch?v=6-60uqW2BAA) | [Download Deliverable 3 Retrospective Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%203/Sprint%203%20Retrospective.mp4)
 
 
 ### Retrospectives
@@ -97,7 +97,7 @@ CalorieMate is a smart, AI-powered application designed for health-conscious use
 [Watch Sprint 2 Planning Video](https://youtu.be/O3cs8ktydx0) | [Download Sprint 2 Planning Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%202/Sprint_2_planning.mp4)
 
 #### Sprint 3 Planning
-[Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=bFEaWUDE7Fc) | [Download Sprint 3 Planning Video]()
+[Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=bFEaWUDE7Fc) | [Download Sprint 3 Planning Video](https://github.com/htmw/2025S-The-Innovators/blob/main/Documentations/Sprint%203/Sprint%203%20Planning.mp4)
 
 
 ### Sprint Burndown Charts
